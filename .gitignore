@@ -1,0 +1,7 @@
+.test/
+*.zip
+
+
+.wrangler/
+node_modules/
+public/

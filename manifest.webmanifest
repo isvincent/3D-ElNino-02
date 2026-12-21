@@ -1,0 +1,22 @@
+{
+  "name": "太平洋氣候實驗室｜聖嬰現象的發生原因與影響",
+  "short_name": "ENSO 實驗室",
+  "lang": "zh-Hant",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#030c19",
+  "theme_color": "#041121",
+  "icons": [
+    {
+      "src": "192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

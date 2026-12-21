@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>聖嬰現象的發生原因與影響｜太平洋氣候實驗室</title>
+    <meta name="theme-color" content="#041121" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icon.svg" />
+    <link rel="apple-touch-icon" href="192.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="world"></div>
+    <div id="pins"></div>
+    <header>
+      <img src="icon.svg" alt="" />太平洋氣候實驗室<span class="divider"></span
+      ><small>ENSO LAB</small>
+      <div class="space"></div>
+      <button id="voice" title="語音導覽" aria-label="語音導覽">
+        <i data-i="sound"></i><span>語音開啟</span></button
+      ><button id="help" aria-label="操作說明"><i data-i="help"></i></button
+      ><button id="full" aria-label="全螢幕"><i data-i="full"></i></button>
+    </header>
+    <main>
+      <div class="over"><b></b><span id="chapter"></span></div>
+      <h1></h1>
+      <p id="desc"></p>
+      <div class="actions">
+        <button id="auto"></button
+        ><button id="more"><i data-i="book"></i>深入了解</button>
+      </div>
+      <div id="modes" hidden></div>
+      <div id="scale">
+        海表溫度距平 <em>°C ・ 模擬</em>
+        <div></div>
+        <section>
+          <span>−3</span><span>−1.5</span><span>0</span><span>+1.5</span
+          ><span>+3</span>
+        </section>
+      </div>
+    </main>
+    <aside>
+      <button id="plus" aria-label="放大">＋</button
+      ><button id="minus" aria-label="縮小">−</button
+      ><button id="reset" aria-label="回到全景" title="回到全景">
+        <i data-i="home"></i></button
+      ><button id="layers" aria-label="圖層與儀表" title="圖層與儀表">
+        <i data-i="layers"></i>
+      </button>
+    </aside>
+    <div id="hint">
+      <i data-i="mouse"></i>拖曳旋轉　·　滾輪縮放　·　點選標記探索
+    </div>
+    <footer>
+      <button id="prev" aria-label="上一章"><i data-i="back"></i></button>
+      <nav></nav>
+      <button id="next" aria-label="下一章"><i data-i="next"></i></button>
+    </footer>
+    <dialog>
+      <button id="close" aria-label="關閉">×</button>
+      <article></article>
+    </dialog>
+    <output hidden></output>
+    <script>
+      if (location.protocol === "file:") {
+        let script = document.createElement("script");
+        script.src = "standalone.js";
+        document.body.append(script);
+      } else import("./app.js");
+    </script>
+  </body>
+</html>
